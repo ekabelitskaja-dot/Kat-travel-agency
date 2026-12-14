@@ -6,7 +6,7 @@ export function ContactStrip() {
   return (
     <section id="contact" className="bg-text py-12 px-6">
       <div className="mx-auto max-w-6xl flex flex-col md:flex-row items-center justify-between gap-6">
-        <p className="font-serif text-2xl text-white">Kat B.</p>
+        <p className="font-serif text-2xl text-white">Kat</p>
         <div className="flex flex-wrap justify-center gap-8 text-sm text-white/60">
           <a
             href={waLink("Hi Kat, I'm interested in a tour")}

@@ -10,7 +10,7 @@ export async function generateMetadata() {
   const t = await getTranslations('tourDetail');
   const [title, description] = t('talkGreeting').split('\n\n');
   return {
-    title: `${title} | Kat B. Private Tours`,
+    title: `${title} | Kat Private Tours`,
     description
   };
 }

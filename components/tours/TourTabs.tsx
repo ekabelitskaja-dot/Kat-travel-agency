@@ -14,20 +14,17 @@ function PricingColumn({
   sizes,
   rates,
   groupLabel,
-  priceLabel,
-  hideHeaderOnMobile = false
+  priceLabel
 }: {
   sizes: number[];
   rates: Array<number | null>;
   groupLabel: string;
   priceLabel: string;
-  /** The second table repeats these labels. On a phone the tables stack, so hide that repeat. */
-  hideHeaderOnMobile?: boolean;
 }) {
   const t = useTranslations();
   return (
     <table className="w-fit border-collapse text-sm">
-      <thead className={hideHeaderOnMobile ? 'hidden sm:table-header-group' : undefined}>
+      <thead>
         <tr>
           <th className="pb-3 pr-6 text-left text-xs font-medium uppercase tracking-[0.14em] text-text-muted whitespace-nowrap sm:pr-24">
             {groupLabel}
@@ -212,21 +209,30 @@ export function TourTabs({tour}: {tour: Tour}) {
             <p className="mt-2 text-sm leading-6 text-text">{t('tourDetail.pricingBody')}</p>
           </div>
           {tour.pricePerPerson?.length ? (
-            <div className="mt-8 grid gap-8 justify-items-start sm:grid-cols-2">
-              <PricingColumn
-                sizes={[1, 2, 3, 4, 5]}
-                rates={tour.pricePerPerson}
-                groupLabel={t('tourDetail.pricingYourGroup')}
-                priceLabel={t('tourDetail.pricingPerPerson')}
-              />
-              <PricingColumn
-                sizes={[6, 7, 8, 9, 10]}
-                rates={tour.pricePerPerson}
-                groupLabel={t('tourDetail.pricingYourGroup')}
-                priceLabel={t('tourDetail.pricingPerPerson')}
-                hideHeaderOnMobile
-              />
-            </div>
+            <>
+              <div className="mt-8 sm:hidden">
+                <PricingColumn
+                  sizes={[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
+                  rates={tour.pricePerPerson}
+                  groupLabel={t('tourDetail.pricingYourGroup')}
+                  priceLabel={t('tourDetail.pricingPerPerson')}
+                />
+              </div>
+              <div className="mt-8 hidden gap-8 sm:grid sm:grid-cols-2 justify-items-start">
+                <PricingColumn
+                  sizes={[1, 2, 3, 4, 5]}
+                  rates={tour.pricePerPerson}
+                  groupLabel={t('tourDetail.pricingYourGroup')}
+                  priceLabel={t('tourDetail.pricingPerPerson')}
+                />
+                <PricingColumn
+                  sizes={[6, 7, 8, 9, 10]}
+                  rates={tour.pricePerPerson}
+                  groupLabel={t('tourDetail.pricingYourGroup')}
+                  priceLabel={t('tourDetail.pricingPerPerson')}
+                />
+              </div>
+            </>
           ) : null}
           <div className="mt-8">
             <p className="text-xs uppercase tracking-[0.18em] text-text-muted">

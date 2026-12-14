@@ -19,8 +19,8 @@ export function localizedUrl(path: string, locale: string = routing.defaultLocal
   return localized === '/' ? SITE_URL : `${SITE_URL}${localized}`;
 }
 
-export const BUSINESS_NAME = 'Kat B. Private Tours';
-export const GUIDE_NAME = 'Kat B.';
+export const BUSINESS_NAME = 'Kat Private Tours';
+export const GUIDE_NAME = 'Kat';
 export const AREA_SERVED = [
   'Playa del Carmen',
   'Tulum',

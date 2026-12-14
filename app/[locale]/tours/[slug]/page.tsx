@@ -13,7 +13,7 @@ export async function generateMetadata({params}: {params: {slug: string}}) {
   const tour = getTourBySlug(params.slug);
   if (!tour) return {};
   return {
-    title: `${tour.name} | Kat B. Private Tours`,
+    title: `${tour.name} | Kat Private Tours`,
     description: tour.tagline.replace(/\n/g, ' ')
   };
 }

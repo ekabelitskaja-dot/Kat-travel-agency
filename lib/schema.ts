@@ -26,7 +26,7 @@ export function personSchema() {
     name: GUIDE_NAME,
     jobTitle: 'Private tour guide',
     description:
-      'Kat B. is a private tour guide in Playa del Carmen, Mexico, running small-group cenote, Mayan ruin and jungle tours across the Riviera Maya in English, Spanish and Russian.',
+      'Kat is a private tour guide in Playa del Carmen, Mexico, running small-group cenote, Mayan ruin and jungle tours across the Riviera Maya in English, Spanish and Russian.',
     knowsLanguage: ['en', 'es', 'ru'],
     address: {
       '@type': 'PostalAddress',

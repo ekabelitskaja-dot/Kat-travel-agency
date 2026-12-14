@@ -8,7 +8,7 @@ import {graphSchema} from '@/lib/schema';
 export async function generateMetadata() {
   const t = await getTranslations('about');
   return {
-    title: `${t('title')} | Kat B. Private Tours`,
+    title: `${t('title')} | Kat Private Tours`,
     description: t('intro')
   };
 }

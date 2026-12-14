@@ -9,7 +9,7 @@ import {graphSchema} from '@/lib/schema';
 
 
 export const metadata = {
-  title: 'Kat B. | Private Tour Guide in Playa del Carmen, Mexico',
+  title: 'Kat | Private Tour Guide in Playa del Carmen, Mexico',
   description:
     'Private tours in Playa del Carmen, Tulum, Cobá & the Riviera Maya. Cenotes, Mayan ruins, jungle adventures. English, Spanish & Russian-speaking guide.',
   keywords: [
@@ -21,7 +21,7 @@ export const metadata = {
     'guía privado playa del carmen'
   ],
   openGraph: {
-    title: 'Kat B. | Private Tour Guide - Playa del Carmen',
+    title: 'Kat | Private Tour Guide - Playa del Carmen',
     description: 'Experience the real Mexico with a private guide. Cenotes, ruins, adventure.',
     images: ['/og-image.jpg']
   }

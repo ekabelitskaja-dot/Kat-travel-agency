@@ -60,7 +60,7 @@ export function WhyKat() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/photos/guide/kat-private-tour-guide-mexico.jpg"
-          alt="Kat B., private tour guide, in a stone passageway at the Cobá ruins"
+          alt="Kat, private tour guide, in a stone passageway at the Cobá ruins"
           className="w-full h-[320px] object-cover object-[30%_78%]"
         />
         <div className="bg-white px-6 pb-3 pt-6">
@@ -78,7 +78,7 @@ export function WhyKat() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/photos/guide/kat-private-tour-guide-mexico.jpg"
-            alt="Kat B., private tour guide, in a stone passageway at the Cobá ruins"
+            alt="Kat, private tour guide, in a stone passageway at the Cobá ruins"
             className="absolute inset-0 w-full h-full object-cover object-[30%_78%]"
           />
         </div>

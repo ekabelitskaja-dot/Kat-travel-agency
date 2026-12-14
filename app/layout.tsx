@@ -4,7 +4,7 @@ import {DM_Sans, Oswald} from 'next/font/google';
 import {SITE_URL} from '@/lib/site';
 import './globals.css';
 
-/** Headings (h1/h2/h3) and the "Kat B." wordmark. */
+/** Headings (h1/h2/h3) and the "Kat" wordmark. */
 const heading = Oswald({
   variable: '--font-heading',
   subsets: ['latin', 'cyrillic'],
@@ -21,7 +21,7 @@ const body = DM_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Kat B. | Private Tour Guide in Playa del Carmen, Mexico',
+  title: 'Kat | Private Tour Guide in Playa del Carmen, Mexico',
   description:
     "Private tours in Playa del Carmen, Tulum, Cobá & the Riviera Maya. Cenotes, Mayan ruins, jungle adventures. English, Spanish & Russian-speaking guide."
 };
